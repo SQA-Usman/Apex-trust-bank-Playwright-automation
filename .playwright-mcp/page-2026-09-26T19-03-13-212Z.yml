@@ -1,0 +1,64 @@
+- generic [ref=e4]:
+  - banner [ref=e37]:
+    - generic [ref=e38]: APEX BANK
+    - generic [ref=e42]:
+      - generic [ref=e43]: Secure NetBanking
+      - button "Reset Database" [ref=e47] [cursor=pointer]
+      - img "Profile" [ref=e53]
+      - button "Sign Out" [ref=e54] [cursor=pointer]
+  - navigation [ref=e55]:
+    - button "Accounts Summary" [ref=e56] [cursor=pointer]
+    - button "Funds Transfer" [ref=e57] [cursor=pointer]
+    - button "Cards Controls" [ref=e58] [cursor=pointer]
+    - button "Loans Center" [ref=e59] [cursor=pointer]
+    - button "Customer Support" [ref=e60] [cursor=pointer]
+    - button "Preferences" [ref=e61] [cursor=pointer]
+  - generic [ref=e62]:
+    - generic [ref=e63]:
+      - img "Profile" [ref=e64]
+      - generic [ref=e65]:
+        - heading "Welcome back, Apex User" [level=1] [ref=e66]
+        - paragraph [ref=e67]: "Apex Trust Retail Banking Portal. Last active: Today"
+    - generic [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Accounts Summary" [level=2] [ref=e71]
+          - button "Hide Balances" [ref=e72] [cursor=pointer]
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e79]: Checking Account
+            - generic [ref=e83]: $4,250.00
+            - generic [ref=e84]: Account ending in -9281
+          - generic [ref=e85]:
+            - generic [ref=e87]: Savings Account
+            - generic [ref=e92]: $18,400.00
+            - generic [ref=e93]: Account ending in -1039
+          - generic [ref=e94]:
+            - generic [ref=e96]: Total Net Worth
+            - generic [ref=e100]: $22,650.00
+            - generic [ref=e101]: Liquid Assets Combined
+      - generic [ref=e102]:
+        - heading "Recent Transactions" [level=2] [ref=e103]
+        - table [ref=e105]:
+          - rowgroup [ref=e106]:
+            - row [ref=e107]:
+              - columnheader "Date" [ref=e108]
+              - columnheader "Description" [ref=e109]
+              - columnheader "Category" [ref=e110]
+              - columnheader "Amount" [ref=e111]
+          - rowgroup [ref=e112]:
+            - row [ref=e113]:
+              - cell "2026-06-04" [ref=e114]
+              - cell "Grocery Store checkout" [ref=e115]
+              - cell "Shopping" [ref=e116]
+              - cell "-$120.50" [ref=e118]
+            - row [ref=e119]:
+              - cell "2026-06-03" [ref=e120]
+              - cell "Salary credit Apex Corp" [ref=e121]
+              - cell "Income" [ref=e122]
+              - cell "+$3500.00" [ref=e124]
+            - row [ref=e125]:
+              - cell "2026-06-01" [ref=e126]
+              - cell "Coffee shop subscription" [ref=e127]
+              - cell "Dining" [ref=e128]
+              - cell "-$15.75" [ref=e130]

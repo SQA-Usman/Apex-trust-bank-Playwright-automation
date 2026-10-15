@@ -1,0 +1,64 @@
+- generic [ref=f2e4]:
+  - banner [ref=f2e37]:
+    - generic [ref=f2e38]: APEX BANK
+    - generic [ref=f2e42]:
+      - generic [ref=f2e43]: Secure NetBanking
+      - button "Reset Database" [ref=f2e47] [cursor=pointer]
+      - img "Profile" [ref=f2e53]
+      - button "Sign Out" [ref=f2e54] [cursor=pointer]
+  - navigation [ref=f2e55]:
+    - button "Accounts Summary" [ref=f2e56] [cursor=pointer]
+    - button "Funds Transfer" [active] [ref=f2e57] [cursor=pointer]
+    - button "Cards Controls" [ref=f2e58] [cursor=pointer]
+    - button "Loans Center" [ref=f2e59] [cursor=pointer]
+    - button "Customer Support" [ref=f2e60] [cursor=pointer]
+    - button "Preferences" [ref=f2e61] [cursor=pointer]
+  - generic [ref=f2e62]:
+    - generic [ref=f2e63]:
+      - img "Profile" [ref=f2e64]
+      - generic [ref=f2e65]:
+        - heading "Welcome back, Apex User" [level=1] [ref=f2e66]
+        - paragraph [ref=f2e67]: "Apex Trust Retail Banking Portal. Last active: Today"
+    - generic [ref=f2e131]:
+      - generic [ref=f2e132]:
+        - heading "Initiate Transfer" [level=2] [ref=f2e133]
+        - generic [ref=f2e134]:
+          - generic [ref=f2e135]:
+            - generic [ref=f2e136]: Transfer Type
+            - combobox [ref=f2e137]:
+              - option "Between My Accounts" [selected]
+              - option "External Wire Transfer"
+          - generic [ref=f2e138]:
+            - generic [ref=f2e139]:
+              - generic [ref=f2e140]: From Account
+              - combobox [ref=f2e141]:
+                - option "Checking ($4250)" [selected]
+                - option "Savings ($18400)"
+            - generic [ref=f2e142]:
+              - generic [ref=f2e143]: To Account
+              - combobox [ref=f2e144]:
+                - option "Checking ($4250)"
+                - option "Savings ($18400)" [selected]
+          - generic [ref=f2e145]:
+            - generic [ref=f2e146]: Transfer Amount ($)
+            - spinbutton "0.00" [ref=f2e147]
+          - button "Execute Transfer" [ref=f2e148] [cursor=pointer]
+      - generic [ref=f2e149]:
+        - generic [ref=f2e150]:
+          - heading "Registered Beneficiaries" [level=2] [ref=f2e151]
+          - button "Add New" [ref=f2e152] [cursor=pointer]
+        - generic [ref=f2e154]:
+          - generic [ref=f2e155]:
+            - generic [ref=f2e156]:
+              - heading "Alice Smith" [level=4] [ref=f2e157]
+              - paragraph [ref=f2e158]: "Chase Bank | Acc: 1234******"
+            - generic [ref=f2e159]:
+              - button [ref=f2e160] [cursor=pointer]
+              - button [ref=f2e163] [cursor=pointer]
+          - generic [ref=f2e167]:
+            - generic [ref=f2e168]:
+              - heading "Bob Jones" [level=4] [ref=f2e169]
+              - paragraph [ref=f2e170]: "Bank of America | Acc: 5544******"
+            - generic [ref=f2e171]:
+              - button [ref=f2e172] [cursor=pointer]
+              - button [ref=f2e175] [cursor=pointer]

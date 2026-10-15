@@ -1,0 +1,84 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - banner [ref=e37]:
+      - generic [ref=e38]: APEX BANK
+      - generic [ref=e42]:
+        - generic [ref=e43]: Secure NetBanking
+        - button "Reset Database" [ref=e47] [cursor=pointer]
+        - img "Profile" [ref=e53]
+        - button "Sign Out" [ref=e54] [cursor=pointer]
+    - navigation [ref=e55]:
+      - button "Accounts Summary" [ref=e56] [cursor=pointer]
+      - button "Funds Transfer" [ref=e57] [cursor=pointer]
+      - button "Cards Controls" [ref=e58] [cursor=pointer]
+      - button "Loans Center" [ref=e59] [cursor=pointer]
+      - button "Customer Support" [ref=e60] [cursor=pointer]
+      - button "Preferences" [ref=e61] [cursor=pointer]
+    - generic [ref=e62]:
+      - generic [ref=e63]:
+        - img "Profile" [ref=e64]
+        - generic [ref=e65]:
+          - heading "Welcome back, Apex User" [level=1] [ref=e66]
+          - paragraph [ref=e67]: "Apex Trust Retail Banking Portal. Last active: Today"
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - heading "Initiate Transfer" [level=2] [ref=e133]
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: Transfer Type
+              - combobox [ref=e137]:
+                - option "Between My Accounts" [selected]
+                - option "External Wire Transfer"
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: From Account
+                - combobox [ref=e141]:
+                  - option "Checking ($4250)" [selected]
+                  - option "Savings ($18400)"
+              - generic [ref=e142]:
+                - generic [ref=e143]: To Account
+                - combobox [ref=e144]:
+                  - option "Checking ($4250)"
+                  - option "Savings ($18400)" [selected]
+            - generic [ref=e145]:
+              - generic [ref=e146]: Transfer Amount ($)
+              - spinbutton "0.00" [ref=e147]
+            - button "Execute Transfer" [ref=e148] [cursor=pointer]
+        - generic [ref=e149]:
+          - generic [ref=e150]:
+            - heading "Registered Beneficiaries" [level=2] [ref=e151]
+            - button "Add New" [ref=e152] [cursor=pointer]
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - generic [ref=e156]:
+                - heading "Alice Smith" [level=4] [ref=e157]
+                - paragraph [ref=e158]: "Chase Bank | Acc: 1234******"
+              - generic [ref=e159]:
+                - button [active] [ref=e160] [cursor=pointer]
+                - button [ref=e163] [cursor=pointer]
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - heading "Bob Jones" [level=4] [ref=e169]
+                - paragraph [ref=e170]: "Bank of America | Acc: 5544******"
+              - generic [ref=e171]:
+                - button [ref=e172] [cursor=pointer]
+                - button [ref=e175] [cursor=pointer]
+  - generic [ref=e180]:
+    - heading "Edit Beneficiary Details" [level=3] [ref=e181]
+    - generic [ref=e182]:
+      - generic [ref=e183]:
+        - generic [ref=e184]: Full Name / Nickname
+        - textbox "e.g. John Doe" [ref=e185]: Alice Smith
+      - generic [ref=e186]:
+        - generic [ref=e187]: Account Number
+        - textbox "e.g. 1234567890" [disabled] [ref=e188]: "1234567890"
+      - generic [ref=e189]:
+        - generic [ref=e190]: Recipient Bank
+        - combobox [ref=e191]:
+          - option "Chase Bank" [selected]
+          - option "Bank of America"
+          - option "Wells Fargo"
+          - option "Citigroup"
+      - generic [ref=e192]:
+        - button "Save Changes" [ref=e193] [cursor=pointer]
+        - button "Cancel" [ref=e194] [cursor=pointer]
