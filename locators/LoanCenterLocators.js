@@ -1,0 +1,22 @@
+export const LoanCenterLocators = {
+    loanCenterNavigation: '#tab-loans',
+    loanType: '#loan-type',
+    loanAmount: '#loan-amount',
+    interestRate: '#loan-rate',
+    loanTerms: '#loan-term',
+    calculateEMI: '#calc-emi-btn',
+    monthlyEMI: '.emi-output > div:nth-child(1) > span:nth-child(2)',
+    totalIntersetPayable: '.emi-output > div:nth-child(2) > span:nth-child(2)',
+    fullName: 'input.terminal-input[type="text"]',
+    annualIncome: '#app-income',
+    employmentStatus: '#app-employment',
+    applyLoanType: 'select.terminal-input',
+    requestedAmount: 'div:has(> label:text("Requested Amount ($)")) > input.terminal-input',
+    submitApplication: '#submit-loan-app',
+    loanApplicationSuccessMessage: '.toast-success',
+    loanApplicationsTitle: '.card-complex h3',
+    loanReferenceIds: '.loan-ref-id',
+    loanApplicationDetails: '.loan-ref-id + div',
+    loanApplicationStatus: 'span',
+
+}
