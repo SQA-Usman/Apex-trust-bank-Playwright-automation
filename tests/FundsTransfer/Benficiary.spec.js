@@ -14,7 +14,7 @@ test.describe('Test Add, Edit, Delete Beneficiaries', () => {
 
     test('Add new Beneficary', async ({ authenticatedPage }) => {
         // Add the Beneficary
-        fundsTransferPage.addBenificary(
+        await fundsTransferPage.addBenificary(
             // Get Data from users.js file
             beneficaryData.name,
             beneficaryData.account,

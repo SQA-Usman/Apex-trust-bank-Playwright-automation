@@ -1,7 +1,7 @@
 import { expect, test } from '../../fixtures/authFixture.js';
 import { LoanCenterPage } from '../../pages/LoanCenterPage.js';
 import { calculateEMI } from '../../testdata/calculateEMI.js';
-import { calculateExpectedEMI, calculateTotalInterest } from '../../utils/EMICalculator.spec.js';
+import { calculateExpectedEMI, calculateTotalInterest } from '../../utils/emiCalculations.js';
 
 test.describe('Validate Loan Center Page', () => {
 
