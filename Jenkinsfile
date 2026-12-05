@@ -2,10 +2,21 @@
 pipeline {
     agent any
 
+    tools {
+        nodejs 'NodeJS-22'
+    }
+
     stages {
         stage('Checkout') {
             steps {
                 checkout scm
+            }
+        }
+
+        stage('Check Node Version') {
+            steps {
+                bat 'node --version'
+                bat 'npm --version'
             }
         }
 
@@ -30,9 +41,12 @@ pipeline {
 
     post {
         always {
-            archiveArtifacts artifacts: 'playwright-report/**', allowEmptyArchive: true
-            archiveArtifacts artifacts: 'test-results/**', allowEmptyArchive: true
-            
+            archiveArtifacts artifacts: 'playwright-report/**',
+                             allowEmptyArchive: true
+
+            archiveArtifacts artifacts: 'test-results/**',
+                             allowEmptyArchive: true
+
             // Publish HTML report in Jenkins
             publishHTML(target: [
                 reportDir: 'playwright-report',

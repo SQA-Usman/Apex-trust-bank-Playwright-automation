@@ -23,7 +23,7 @@ test.describe('Loan Application Flow', () => {
                 const displaysRefrenceID = await loanCenterPage
                     .getLoanApplicationRefrenceID(refrenceID)
 
-                expect(displaysRefrenceID).toHaveText(refrenceID)
+                await expect(displaysRefrenceID).toHaveText(refrenceID)
 
                 const loanApplicationDetails = await loanCenterPage.getLoanApplicationDetails(refrenceID)
 

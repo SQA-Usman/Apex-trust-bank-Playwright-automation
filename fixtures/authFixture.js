@@ -11,6 +11,7 @@ export const test = base.extend({
         const loginPage = new LoginPage(page);
 
         await loginPage.login(validUser.username, validUser.password);
+        await expect(page.locator('#welcome-banner')).toContainText('Welcome back, Apex User');
 
         await use(page);
     }

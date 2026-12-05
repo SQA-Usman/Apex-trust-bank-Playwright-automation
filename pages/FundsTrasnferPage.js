@@ -1,9 +1,11 @@
+import { BasePage } from './1_BasePage';
 import { expect } from '@playwright/test';
 import { FundsTransferLocaters } from '../locators/FundsTransferLocators.js';
 
-export class FundsTransferPage {
+export class FundsTransferPage extends BasePage {
     constructor(page) {
-        this.page = page
+        super(page)
+        
         this.locators = FundsTransferLocaters;
 
     }
