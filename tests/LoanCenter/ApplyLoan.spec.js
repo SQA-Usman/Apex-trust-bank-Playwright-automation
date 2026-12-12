@@ -36,7 +36,6 @@ test.describe('Loan Application Flow', () => {
 
                 expect(actualStatus).toBe(expectedStatus)
 
-// jeenkins test
 
             }
         )    
