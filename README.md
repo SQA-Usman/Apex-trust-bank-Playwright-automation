@@ -232,52 +232,118 @@ The Jenkins pipeline is configured to archive test execution artifacts and publi
 
 ---
 
-## 📁 Project Structure
+## 📁 Complete Project Structure
 
 ```text
 APEX-TRUST-BANK-PLAYWRIGHT-AUTOMATION/
+│
+├── .github/
+│   └── workflows/
+│       └── playwright.yml
+│
+├── .playwright-mcp/
+│   └── Browser debugging logs and snapshots
 │
 ├── fixtures/
 │   └── authFixture.js
 │
 ├── locators/
-│   ├── PreferenceLocators.js
-│   └── ...
+│   ├── AccountSummaryLocators.js
+│   ├── CardControlLocators.js
+│   ├── CustomerSupportLocators.js
+│   ├── FundsTransferLocators.js
+│   ├── LoanCenterLocators.js
+│   ├── LoginLocators.js
+│   └── PreferencesLocators.js
 │
 ├── pages/
-│   ├── PreferencesPage.js
-│   └── ...
+│   ├── 1_BasePage.js
+│   ├── AccountSummaryPage.js
+│   ├── CardsControlPage.js
+│   ├── CustomerSupportPage.js
+│   ├── FundsTrasnferPage.js
+│   ├── LoanCenterPage.js
+│   ├── LoginPage.js
+│   └── PreferencesPage.js
 │
 ├── testdata/
-│   ├── preferencesData.js
 │   ├── files/
 │   │   └── sample.pdf
-│   └── ...
+│   ├── calculateEMI.js
+│   ├── loanApplications.js
+│   ├── preferencesData.js
+│   ├── supportTicket.js
+│   └── users.js
 │
 ├── tests/
-│   ├── Preferences/
-│   │   ├── UpdatePassword.spec.js
-│   │   └── UpdateProfile.spec.js
+│   ├── AccountSummary/
+│   │   └── accountSummary.spec.js
+│   │
+│   ├── CardControl/
+│   │   └── CardsControl.spec.js
 │   │
 │   ├── CustomerSupport/
-│   │   └── ...
+│   │   └── SupportTicket.spec.js
 │   │
-│   └── ...
+│   ├── FundsTransfer/
+│   │   ├── Benficiary.spec.js
+│   │   └── Transaction.spec.js
+│   │
+│   ├── LoanCenter/
+│   │   ├── ApplyLoan.spec.js
+│   │   └── EMICalculator.spec.js
+│   │
+│   ├── Login/
+│   │   └── Login.spec.js
+│   │
+│   └── Preferences/
+│       ├── UpdatePassword.spec.js
+│       └── UpdateProfile.spec.js
+│
+├── utils/
+│   ├── emiCalculations.js
+│   └── getExpectedLoanStatus.js
 │
 ├── playwright-report/
 │
 ├── test-results/
 │
-├── playwright.config.js
+├── AGENTS.md
 ├── Jenkinsfile
 ├── package.json
 ├── package-lock.json
+├── playwright.config.js
+├── .gitignore
 └── README.md
 ```
 
-*The structure above illustrates the main framework components. Refer to the repository for the complete directory structure.*
+### 📂 Directory Responsibilities
 
----
+| Directory / File | Responsibility |
+|---|---|
+| `.github/workflows/` | GitHub Actions workflow configuration |
+| `.playwright-mcp/` | Playwright MCP debugging logs and snapshots |
+| `fixtures/` | Reusable authentication fixtures |
+| `locators/` | Centralized page element locators |
+| `pages/` | Page Object Model classes and reusable interactions |
+| `testdata/` | External test data and input datasets |
+| `testdata/files/` | Files used in upload scenarios |
+| `tests/` | Organized functional test specifications |
+| `utils/` | Reusable calculation and business logic utilities |
+| `playwright-report/` | Generated Playwright HTML report |
+| `test-results/` | Test execution results and metadata |
+
+### ⚙️ Root Configuration Files
+
+| File | Purpose |
+|---|---|
+| `playwright.config.js` | Playwright test configuration |
+| `Jenkinsfile` | Jenkins CI pipeline definition |
+| `package.json` | Project dependencies and npm scripts |
+| `package-lock.json` | Dependency version locking |
+| `AGENTS.md` | Project-specific agent instructions |
+| `.gitignore` | Files and folders excluded from Git tracking |
+| `README.md` | Project documentation |
 
 ## 🚀 Getting Started
 
